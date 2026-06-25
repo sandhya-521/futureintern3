@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitZone Gym</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(-45deg,#ff512f,#dd2476,#24c6dc,#514a9d);
+background-size:400% 400%;
+animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.hero h1{
+font-size:60px;
+animation:fadeDown 1s;
+}
+
+.hero p{
+margin-top:15px;
+font-size:22px;
+}
+
+.btn{
+margin-top:20px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+section{
+padding:80px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+text-align:center;
+}
+
+.stat-box{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+}
+
+.stat-box h2{
+font-size:45px;
+color:#38bdf8;
+}
+
+.testimonials{
+text-align:center;
+}
+
+.review{
+font-size:22px;
+padding:30px;
+background:#1e293b;
+border-radius:15px;
+max-width:700px;
+margin:auto;
+}
+
+.contact{
+display:flex;
+justify-content:center;
+}
+
+form{
+width:500px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.stats{
+grid-template-columns:1fr;
+}
+
+nav{
+padding:15px;
+}
+
+nav ul{
+gap:10px;
+font-size:14px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<h2>FitZone Gym</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#plans">Plans</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>Transform Your Body</h1>
+
+<p>Join FitZone Gym & Become Stronger Every Day</p>
+
+<button class="btn">Join Now</button>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Certified Trainers</h3>
+<p>Expert trainers helping you achieve your goals.</p>
+</div>
+
+<div class="card">
+<h3>Modern Equipment</h3>
+<p>State-of-the-art machines and workout zones.</p>
+</div>
+
+<div class="card">
+<h3>Healthy Lifestyle</h3>
+<p>Fitness programs and diet guidance.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Our Achievements</h2>
+
+<div class="stats">
+
+<div class="stat-box">
+<h2 id="members">0</h2>
+<p>Members</p>
+</div>
+
+<div class="stat-box">
+<h2 id="trainers">0</h2>
+<p>Trainers</p>
+</div>
+
+<div class="stat-box">
+<h2 id="branches">0</h2>
+<p>Branches</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Weight Training</h3>
+<p>Build strength with professional guidance.</p>
+</div>
+
+<div class="card">
+<h3>Cardio Programs</h3>
+<p>Improve endurance and burn calories.</p>
+</div>
+
+<div class="card">
+<h3>Personal Coaching</h3>
+<p>Customized fitness plans.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="plans">
+
+<h2 class="section-title">Membership Plans</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Basic</h3>
+<h2>₹999/month</h2>
+<p>Gym Access</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<h2>₹1999/month</h2>
+<p>Gym + Trainer</p>
+</div>
+
+<div class="card">
+<h3>Elite</h3>
+<h2>₹2999/month</h2>
+<p>All Facilities Included</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2 class="section-title">Testimonials</h2>
+
+<div class="review" id="reviewBox">
+"Best gym experience I've ever had!"
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button class="btn">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 FitZone Gym | Future Interns Project
+</footer>
+
+<script>
+
+function animateValue(id,start,end,duration){
+
+let obj=document.getElementById(id);
+
+let range=end-start;
+
+let current=start;
+
+let increment=end>start?1:-1;
+
+let stepTime=Math.abs(Math.floor(duration/range));
+
+let timer=setInterval(function(){
+
+current+=increment;
+
+obj.textContent=current;
+
+if(current==end){
+
+clearInterval(timer);
+
+}
+
+},stepTime);
+
+}
+
+animateValue("members",0,500,2000);
+animateValue("trainers",0,25,2000);
+animateValue("branches",0,8,2000);
+
+const reviews=[
+'"Best gym experience I have ever had!"',
+'"Excellent trainers and modern equipment!"',
+'"Highly recommended for fitness enthusiasts!"',
+'"Great environment and friendly staff!"'
+];
+
+let index=0;
+
+setInterval(()=>{
+
+index=(index+1)%reviews.length;
+
+document.getElementById("reviewBox").innerHTML=reviews[index];
+
+},3000);
+
+</script>
+
+</body>
+</html>
